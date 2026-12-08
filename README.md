@@ -153,4 +153,4 @@ Kalori Sayar tıbbi tanı veya tedavi aracı değildir. Fotoğraf ve AI tabanlı
 
 ## Lisans
 
-Henüz açık kaynak lisansı seçilmemiştir. `LICENSE` dosyası eklenene kadar tüm haklar saklıdır.
+Bu projede açık kaynak lisansı verilmemiştir. Feti Çolak'a ait özgün içerik [All Rights Reserved](LICENSE) kapsamındadır; üçüncü taraf veri, yazılım ve içerikler kendi lisanslarına tabidir.
